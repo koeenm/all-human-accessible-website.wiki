@@ -33,3 +33,5 @@ Ik heb dit ingeschoten als issue van Myrna en zodra ik het probleem had opgelost
 
 ![issue van myrna](https://i.imgur.com/tmJFBKE.png)
 
+Ook is het van belang dat we 'mobile first' de website maken. Zodat de website goed responsive is en dus op elke website toegankelijk is.
+

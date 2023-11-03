@@ -4,13 +4,13 @@ We hebben de opdracht gekregen om voor De Hallen een website te maken waardoor m
 
 ## Navigeer door deze wiki heen. 
 
-* [Ontwerp](https://github.com/koeenm/the-client-website/wiki/Ontwerp)
+* [Ontwerp](https://github.com/koeenm/all-human-accessible-website/wiki/Ontwerp)
 
-* [Analyse](https://github.com/koeenm/the-client-website/wiki/Analyse)
+* [Analyse](https://github.com/koeenm/all-human-accessible-website/wiki/Analyse)
 
-* [Bouwen](https://github.com/koeenm/the-client-website/wiki/Bouwen)
+* [Bouwen](https://github.com/koeenm/all-human-accessible-website/wiki/Bouwen)
 
-* [Testen](https://github.com/koeenm/the-client-website/Testen)
+* [Testen](https://github.com/koeenm/all-human-accessible-website/Testen)
 
 * [Presentatie opdrachtgever](https://github.com/koeenm/the-client-website/wiki/Presentatie-opdrachtgever)
 

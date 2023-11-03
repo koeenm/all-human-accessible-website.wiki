@@ -6,7 +6,7 @@
 
 * [Bouwen](https://github.com/koeenm/the-client-website/wiki/Bouwen)
 
-* [Testen](httpsp://github.com/koeenm/the-client-website/Testen)
+* [Testen](https://github.com/koeenm/the-client-website/Testen)
 
 * [Presentatie opdrachtgever](https://github.com/koeenm/the-client-website/wiki/Presentatie-opdrachtgever)
 

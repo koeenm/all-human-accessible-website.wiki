@@ -26,4 +26,5 @@ Dit ziet er namelijk nog niet heel mooi uit, en wellicht ook niet heel duidelijk
  
 ![tab focus gif](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzFqbDZxZmJ3bTRuenFqeWZ4MzI4Njl5YXBkejhnNmY3a3dtZXJjNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BJOzfdn47W0lguBn0l/giphy.gif)
 
+Dit is te maken door het element aan te duiden in de css en daarachter :focus te zetten. Dan kan je de eigenschappen van het element bewerken, wanneer het element gefocusd is.
 

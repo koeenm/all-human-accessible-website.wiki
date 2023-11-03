@@ -2,10 +2,16 @@
 
 ## Bouwproces
 
-We starten deze sprint met het ontwerpen van een site. Hierna zijn we met zijn allen gaan bouwen. Iemand werkte aan de header, de ander aan de navigatie bar. De taak verdeling kon beter. Na ons gesprek met Myrna bij De Hallen waren we tot de conclusie gekomen opnieuw te beginnen. 
+We startten deze sprint met het ontwerpen van een site. Hierna zijn we met zijn allen gaan bouwen. Iemand werkte aan de header, de ander aan de navigatie bar. De taak verdeling kon beter. Na ons gesprek met Myrna bij De Hallen waren we tot de conclusie gekomen opnieuw te beginnen. 
+
+We zijn veel van ontwerp van de site veranderd. Dit had meerdere redenen, die bij ontwerpen worden genoemd. Dit zorgde ervoor dat we vaak de website compleet leeg opnieuw begonnen. 
+
+Met het ontwerp waar we nu mee bezig zijn ben heb ik de homepagina en het initiatieven gedeelte gemaakt. Ik heb hierbij er voor gezorgd dat ik duidelijke html heb gebruikt en duidelijke naamgeving van de elementen.
 
 
-## Conventies van Ryan
+####
+***
+ Conventies van Ryan
 
 2.2.1 Indentation
 
@@ -36,7 +42,7 @@ Use a semicolon after every declaration;
 
 Hier is een stukje code waarbij ik de code conventies heb toegepast
 
-## Conventies van Koen
+#### Conventies van Koen
 
 2.2.1
 Indentation  

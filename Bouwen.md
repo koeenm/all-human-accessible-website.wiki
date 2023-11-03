@@ -9,6 +9,7 @@ We zijn veel van ontwerp van de site veranderd. Dit had meerdere redenen, die bi
 Met het ontwerp waar we nu mee bezig zijn ben heb ik de homepagina en het initiatieven gedeelte gemaakt. Ik heb hierbij er voor gezorgd dat ik duidelijke html heb gebruikt en duidelijke naamgeving van de elementen.
 
 
+
 #### Conventies van Ryan
 
 2.2.1 Indentation

@@ -15,3 +15,14 @@ Ik zoomde even verder in op waar het probleem precies zat, en zag dat dit de h1'
 ![contrast probleem](https://i.imgur.com/GnWItQ4.png)
 
 Ik kan dit probleem oplossen door bijvoorbeeld een achtergrond met een hoog contrast achter de tekst te zetten, maar hierdoor ga je het plaatje wel een stuk minder goed kunnen zien. Dus hier moeten we met zijn allen in het groepje nog even goed naar kijken, en communiceren hoe we dit het beste kunnen gaan oplossen.
+
+## Tab test
+
+De website tabt op een chronologische manier, maar de tab focus ziet er nog niet mooi uit, en hij slaat een paar plaatjes over, die plaatjes zijn overigens niet per se nodig voor het gebruik van de website, maar het zou wel goed zijn als je ze nog even goed kan bekijken. Dit kan ik laten gebeuren door middel van de tabindex. Ook zou het mooi zijn om een mooiere focus state te hebben en misschien wel een kleine animatie erbij maken.
+
+![huidige focus state](https://i.imgur.com/DAXZEKr.png)
+
+Dit ziet er namelijk nog niet heel mooi uit, en wellicht ook niet heel duidelijk. We kunnen het wel zo maken zoals ik op deze andere website heb gedaan: 
+![tab focus gif](C:\Users\maijk\OneDrive\Afbeeldingen\Schermopnamen\adsb site analyse\GIFMaker_me.gif)
+
+

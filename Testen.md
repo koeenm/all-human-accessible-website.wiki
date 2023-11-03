@@ -23,6 +23,6 @@ De website tabt op een chronologische manier, maar de tab focus ziet er nog niet
 ![huidige focus state](https://i.imgur.com/DAXZEKr.png)
 
 Dit ziet er namelijk nog niet heel mooi uit, en wellicht ook niet heel duidelijk. We kunnen het wel zo maken zoals ik op deze andere website heb gedaan: 
-![tab focus gif](C:\Users\maijk\OneDrive\Afbeeldingen\Schermopnamen\adsb site analyse\GIFMaker_me.gif)
+![tab focus gif](https://gifmaker.me/video-to-gif/download/20231102-23-l1ohNfcsewA4AnVN-jsaOWw/GIFMaker_me.gif)
 
 

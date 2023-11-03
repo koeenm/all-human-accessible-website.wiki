@@ -1,11 +1,13 @@
 ## Navigeer door deze wiki heen. 
 
-* [Ontwerp](https://github.com/Ryank2004/the-client-website/wiki/Ontwerp)
+* [Ontwerp](https://github.com/koeenm/the-client-website/wiki/Ontwerp)
 
-* [Analyse](https://github.com/Ryank2004/the-client-website/wiki/Analyse)
+* [Analyse](https://github.com/koeenm/the-client-website/wiki/Analyse)
 
-* [Bouwen](https://github.com/Ryank2004/the-client-website/wiki/Bouwen)
+* [Bouwen](https://github.com/koeenm/the-client-website/wiki/Bouwen)
 
-* [Presentatie opdrachtgever](https://github.com/Ryank2004/the-client-website/wiki/Presentatie-opdrachtgever)
+* [Testen](httpsp://github.com/koeenm/the-client-website/Testen)
+
+* [Presentatie opdrachtgever](https://github.com/koeenm/the-client-website/wiki/Presentatie-opdrachtgever)
 
 

@@ -1,6 +1,4 @@
-# Bouwen
-
-## Bouwproces
+# Bouwproces
 
 We startten deze sprint met het ontwerpen van een site. Hierna zijn we met zijn allen gaan bouwen. Iemand werkte aan de header, de ander aan de navigatie bar. De taak verdeling kon beter. Na ons gesprek met Myrna bij De Hallen waren we tot de conclusie gekomen opnieuw te beginnen. 
 
@@ -12,6 +10,8 @@ Op donderdag 2 november hebben wij, met behulp van Eva, feedback kunnen krijgen 
 Ik heb dit ingeschoten als issue van Myrna en zodra ik het probleem had opgelost heb ik de issue gesloten met een comment erbij.
 
 ![issue van myrna](https://i.imgur.com/tmJFBKE.png)
+
+### Conventies
 
 #### Conventies van Ryan
 

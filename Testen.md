@@ -22,7 +22,8 @@ De website tabt op een chronologische manier, maar de tab focus ziet er nog niet
 
 ![huidige focus state](https://i.imgur.com/DAXZEKr.png)
 
-Dit ziet er namelijk nog niet heel mooi uit, en wellicht ook niet heel duidelijk. We kunnen het wel zo maken zoals ik op deze andere website heb gedaan: 
-![tab focus gif](https://gifmaker.me/video-to-gif/download/20231102-23-l1ohNfcsewA4AnVN-jsaOWw/GIFMaker_me.gif)
+Dit ziet er namelijk nog niet heel mooi uit, en wellicht ook niet heel duidelijk. We kunnen het wel zo maken zoals ik op een andere website die ik heb gemaakt heb gedaan, of iets in die richting: 
+ 
+![tab focus gif](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzFqbDZxZmJ3bTRuenFqeWZ4MzI4Njl5YXBkejhnNmY3a3dtZXJjNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BJOzfdn47W0lguBn0l/giphy.gif)
 
 

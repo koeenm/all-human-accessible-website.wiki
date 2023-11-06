@@ -14,7 +14,7 @@ Ik zoomde even verder in op waar het probleem precies zat, en zag dat dit de h1'
 
 ![contrast probleem](https://i.imgur.com/GnWItQ4.png)
 
-Ik kan dit probleem oplossen door bijvoorbeeld een achtergrond met een hoog contrast achter de tekst te zetten, maar hierdoor ga je het plaatje wel een stuk minder goed kunnen zien. Dus hier moeten we met zijn allen in het groepje nog even goed naar kijken, en communiceren hoe we dit het beste kunnen gaan oplossen.
+Ik kan dit probleem oplossen door bijvoorbeeld een achtergrond met een hoog contrast achter de tekst te zetten, maar hierdoor ga je het plaatje wel een stuk minder goed kunnen zien. Of ik kan de tekst buiten het plaatje neerzetten, maar dat zou weer voor mogelijke verwarring kunnen zorgen. Dus hier moeten we met zijn allen in het groepje nog even goed naar kijken, en communiceren hoe we dit het beste kunnen gaan oplossen.
 
 ## Tab test
 
